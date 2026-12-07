@@ -30,9 +30,9 @@
     "@electric-sql/pglite": "^0.6.1",
     "drizzle-orm": "^0.45.4",
     "markdown-it": "14.3.3",
-    "postgres": "^3.4.9",
+    "postgres": "^3.4.10",
     "sanitize-html": "2.18.2",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "zod": "^4.6.7"
   },
   "devDependencies": {
