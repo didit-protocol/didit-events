@@ -16,22 +16,22 @@
     "@didit-events/core": "workspace:*",
     "@didit-events/ui": "workspace:*",
     "@didit-protocol/sdk-web": "0.7.0",
-    "@electric-sql/pglite": "^0.6.1",
-    "@mediapipe/tasks-vision": "^1.2.3",
-    "@sentry/browser": "11.20.0",
-    "@sentry/nextjs": "11.20.0",
+    "@electric-sql/pglite": "^0.6.3",
+    "@mediapipe/tasks-vision": "^1.5.0",
+    "@sentry/browser": "11.28.0",
+    "@sentry/nextjs": "11.28.0",
     "drizzle-orm": "^0.45.4",
-    "jose": "^6.2.18",
-    "next": "16.4.6",
-    "postgres": "^3.4.9",
+    "jose": "^6.3.1",
+    "next": "16.5.3",
+    "postgres": "^3.4.11",
     "qrcode-generator": "^2.0.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0"
   }
 }
